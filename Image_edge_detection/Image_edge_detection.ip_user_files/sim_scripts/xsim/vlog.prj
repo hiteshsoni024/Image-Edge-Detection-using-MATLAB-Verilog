@@ -1,0 +1,13 @@
+sv xpm  \
+"C:/XilinxVivado/Vivado/2024.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
+
+verilog blk_mem_gen_v8_4_9  \
+"../../ipstatic/simulation/blk_mem_gen_v8_4.v" \
+
+verilog xil_defaultlib  \
+"../../../Image_edge_detection.gen/sources_1/ip/Image_RAM/sim/Image_RAM.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

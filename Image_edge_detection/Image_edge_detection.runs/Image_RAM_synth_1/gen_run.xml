@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="Image_RAM_synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1762418438">
+  <File Type="REPORTS-TCL" Name="Image_RAM_reports.tcl"/>
+  <File Type="RDS-UTIL" Name="Image_RAM_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="Image_RAM_utilization_synth.pb"/>
+  <File Type="PA-TCL" Name="Image_RAM.tcl"/>
+  <File Type="RDS-RDS" Name="Image_RAM.vds"/>
+  <File Type="RDS-DCP" Name="Image_RAM.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Image_RAM" RelGenDir="$PGENDIR/Image_RAM">
+    <File Path="$PSRCDIR/sources_1/ip/Image_RAM/Image_RAM.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="Image_RAM"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/Image_RAM" RelGenDir="$PGENDIR/Image_RAM">
+    <File Path="$PSRCDIR/sources_1/ip/Image_RAM/Image_RAM.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="Image_RAM"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>
